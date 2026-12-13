@@ -33,7 +33,6 @@ export default function Partners() {
           </div>
         </div>
       </div>
-      <p className="partners__note">Proyecto de portfolio: evento ficticio, sin afiliación ni patrocinio de las marcas mostradas.</p>
     </section>
   );
 }
